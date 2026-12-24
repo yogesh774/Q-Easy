@@ -1,0 +1,53 @@
+
+html, body, #root {
+  height: 100%;
+}
+
+
+.full-height-row {
+  min-height: 100vh; 
+}
+
+.login-branding-panel {
+  background: linear-gradient(135deg, #007bff, #0056b3); 
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  text-align: center;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-branding-panel h1 {
+  font-size: 3.5rem;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); 
+}
+
+.login-branding-panel p.lead {
+  font-size: 1.5rem;
+  opacity: 0.9;
+}
+
+
+.col-md-6.d-flex.align-items-center.justify-content-center {
+  background-color: #f8f9fa; 
+}
+
+
+.card {
+  border-radius: 0.75rem !important; 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); 
+}
+
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.25);
+}
+
+.d-grid button.btn-lg {
+  padding: 1rem 2rem;
+  font-size: 1.25rem;
+  border-radius: 0.5rem;
+}

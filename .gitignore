@@ -1,0 +1,7 @@
+backend/firebase-service-account.json 
+backend/.env 
+node_modules/ 
+
+.env
+**/.env
+backend/.env
